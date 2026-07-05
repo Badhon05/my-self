@@ -4,4 +4,18 @@ h2{
 }
 
 #ant{color: blue;
+
+}
+
+.babu{
+    color: blueviolet;
+    text-shadow: 10px;
+    text-align: right;
+}
+
+p{
+    border: 10px solid yellow;
+    margin: 10px ;
+    padding: 10px;
+    text-align: justify;
 }
